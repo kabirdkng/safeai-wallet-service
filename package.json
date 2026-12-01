@@ -1,0 +1,13 @@
+{
+  "name": "safeai-wallet-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small HTTP wallet service using integer paise and SQLite.",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js"
+  }
+}
