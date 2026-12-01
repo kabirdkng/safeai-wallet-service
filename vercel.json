@@ -4,7 +4,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "http://142.93.214.215/:path*"
+      "destination": "https://safeai-wallet.142.93.214.215.sslip.io/:path*"
     }
   ]
 }
