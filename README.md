@@ -12,6 +12,8 @@ npm start
 
 The server listens on `http://localhost:3000`. Set `PORT` or `DB_PATH` to change the defaults. The database directory is created automatically.
 
+Hosted demo: [safeai-wallet-service.vercel.app](https://safeai-wallet-service.vercel.app/). The API is available under `/api`; for example, [GET /api/health](https://safeai-wallet-service.vercel.app/api/health).
+
 Run the end-to-end suite with:
 
 ```sh
