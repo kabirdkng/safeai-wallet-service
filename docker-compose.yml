@@ -1,12 +1,19 @@
 services:
   wallet:
     build: .
-    ports:
-      - "3000:3000"
     environment:
       DB_PATH: /data/wallet.sqlite
     volumes:
       - wallet_data:/data
+    networks:
+      wallet_proxy:
+        aliases:
+          - safeai-wallet-api
 
 volumes:
   wallet_data:
+
+networks:
+  wallet_proxy:
+    external: true
+    name: safeai-wallet-proxy

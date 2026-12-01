@@ -53,6 +53,8 @@ Errors have the shape `{"error":{"code":"...","message":"..."}}`. Insufficient f
 
 The real HTTP tests cover a successful transfer, a refused overdraft with unchanged balances, parallel overspend, idempotency replay and conflict, failed-key reuse, validation, self-transfer, activity, and restart persistence.
 
+For the hosted build, Vercel runs `npm test` before building the small API status page. The page is served over HTTPS and forwards `/api/*` to the API container on the DigitalOcean droplet. The API database remains on the droplet's persistent Docker volume. Vercel runs the tests on each Git push; the backend container is updated with `docker compose up -d --build` on the droplet.
+
 ## Scope and next change
 
 Authentication, authorization, KYC, fees, multiple currencies, settlement, and a UI are outside this exercise. Before production use, I would add authenticated ownership checks and a durable append-only ledger with reconciliation.
